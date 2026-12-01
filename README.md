@@ -13,7 +13,7 @@ The core workspace is designed to work offline. See the [privacy notes](PRIVACY.
 
 ## Your personal workspace
 
-<p align="center"><img src="assets/screenshots/workspace.png" width="880" alt="The Sophitia browser prototype showing prompt channels, a project timeline and linked files."></p>
+<p align="center"><img src="assets/screenshots/workspace-rounded.svg" width="880" alt="The Sophitia browser prototype showing prompt channels, a project timeline and linked files."></p>
 
 - **Prompts** to reuse your best instructions in one click.
 - **Spaces** to keep project notes, prompts and resources together.
@@ -24,7 +24,7 @@ The screenshots show the V31 browser prototype with example content.
 
 ## Eight moods, one familiar
 
-<p align="center"><img src="assets/screenshots/themes.png" width="760" alt="Eight Sophitia themes: Aether Classic, Aether Violet, Obsidian, Pearl, Azure Slate, Lagoon Teal, Rose Dusk and Ivory Grey."></p>
+<p align="center"><img src="assets/screenshots/themes-rounded.svg" width="760" alt="Eight Sophitia themes: Aether Classic, Aether Violet, Obsidian, Pearl, Azure Slate, Lagoon Teal, Rose Dusk and Ivory Grey."></p>
 
 From deep graphite to soft ivory, make your little workspace feel like yours.
 
