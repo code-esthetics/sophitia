@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="109" height="34" viewBox="0 0 109 34">
-  <rect x=".5" y=".5" width="108" height="33" rx="8" fill="#222434" stroke="#696480"/>
-  <g fill="none" stroke="#a1e5d7" stroke-width="1.25">
-    <rect x="11.5" y="11.5" width="13" height="11" rx="2"/>
-    <path d="M11.5 15h13m-8 0v7.5"/>
+  <rect x=".5" y=".5" width="108" height="33" rx="9" fill="#202333" stroke="#656181"/>
+  <g fill="none" stroke="#a1e5d7" stroke-width="1.35" stroke-linecap="round">
+    <rect x="10.5" y="10.5" width="15" height="13" rx="2.5"/>
+    <path d="M11 14.5h14m-9 0v8.5m3-5.5h3m-3 3h3"/>
   </g>
-  <text x="32" y="22" fill="#f3edfd" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="650">Workspace</text>
+  <text x="32" y="21.5" fill="#f3edfd" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">Workspace</text>
 </svg>
