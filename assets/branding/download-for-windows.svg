@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="48" viewBox="0 0 248 48">
+  <defs>
+    <linearGradient id="violet" x2="1" y2="1">
+      <stop stop-color="#6730b1"/>
+      <stop offset="1" stop-color="#451b82"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="246" height="46" rx="11" fill="url(#violet)" stroke="#d8aeff" stroke-width="2"/>
+  <path d="M22 16h7v7h-7zm9 0h7v7h-7zm-9 9h7v7h-7zm9 0h7v7h-7z" fill="#eafbfa"/>
+  <text x="49" y="30" fill="#eafbfa" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">Download for Windows</text>
+</svg>
