@@ -3,6 +3,7 @@
   <h1>Sophitia</h1>
   <p><strong>Big ideas. Tiny owl.</strong></p>
   <p>Your personal knowledge, prompts and creative workspace — always within wingspan.</p>
+  <p><img src="assets/branding/header-values.svg" width="880" alt="Local-first · Privacy-first · Desktop-companion"></p>
   <p>Windows desktop app in development</p>
   <p><a href="https://code-esthetics.github.io/sophitia/"><strong>Play the owl message game</strong></a></p>
   <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
