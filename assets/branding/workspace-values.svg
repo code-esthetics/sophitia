@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148">
+  <defs>
+    <linearGradient id="background">
+      <stop stop-color="#102731"/>
+      <stop offset=".52" stop-color="#171a2c"/>
+      <stop offset="1" stop-color="#241934"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="148" rx="12" fill="url(#background)"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <g font-size="15" font-weight="600">
+      <text x="30" y="38" fill="#87e0d5">01</text>
+      <text x="323" y="38" fill="#c6d5f7">02</text>
+      <text x="616" y="38" fill="#ddc3f6">03</text>
+    </g>
+    <path d="M58 33h222" stroke="#87e0d5"/>
+    <path d="M351 33h222" stroke="#c6d5f7"/>
+    <path d="M644 33h222" stroke="#ddc3f6"/>
+    <g fill="#f3eefb" font-size="24" font-weight="700">
+      <text x="30" y="73">Local-first</text>
+      <text x="323" y="73">Privacy-focused</text>
+      <text x="616" y="73">AI-enhanced</text>
+    </g>
+    <g fill="#ced7e1" font-size="17">
+      <text x="30" y="105">Your workspace,<tspan x="30" dy="21">on your device.</tspan></text>
+      <text x="323" y="105">Designed to work<tspan x="323" dy="21">without an account.</tspan></text>
+      <text x="616" y="105">Optional on-device AI<tspan x="616" dy="21">on the roadmap.</tspan></text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="228" viewBox="0 0 880 228">
+  <defs>
+    <linearGradient id="background" x2="1" y2=".75">
+      <stop stop-color="#231c3a"/>
+      <stop offset=".55" stop-color="#161b2b"/>
+      <stop offset="1" stop-color="#102a36"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="228" rx="12" fill="url(#background)"/>
+  <path d="M54 46h777M39 172h802" stroke="#506275"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <g fill="#182033" stroke-width="1.5">
+      <circle cx="54" cy="46" r="14" stroke="#ddbdfb"/>
+      <circle cx="347" cy="46" r="14" stroke="#91eadb"/>
+      <circle cx="640" cy="46" r="14" stroke="#c2d6fb"/>
+    </g>
+    <g text-anchor="middle" font-size="13" font-weight="600">
+      <text x="54" y="51" fill="#ddbdfb">01</text>
+      <text x="347" y="51" fill="#91eadb">02</text>
+      <text x="640" y="51" fill="#c2d6fb">03</text>
+    </g>
+    <g fill="#f3eefb" font-size="21" font-weight="700">
+      <text x="39" y="99">Polish your prompts</text>
+      <text x="332" y="99">Organize effortlessly</text>
+      <text x="625" y="99">Find what matters</text>
+    </g>
+    <g fill="#cdd7e3" font-size="17">
+      <text x="39" y="129">Fix typos, punctuation<tspan x="39" dy="22">and awkward spacing.</tspan></text>
+      <text x="332" y="129">Suggest useful tags, titles<tspan x="332" dy="22">and destinations.</tspan></text>
+      <text x="625" y="129">Smarter search and helpful<tspan x="625" dy="22">contextual suggestions.</tspan></text>
+    </g>
+    <text x="39" y="203" fill="#91eadb" font-size="16" font-weight="600">Optional local AI · On-device processing · Review before applying</text>
+  </g>
+</svg>

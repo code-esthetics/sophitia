@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play with the Sophitia owl and collect all 30 messages.">
+  <meta name="theme-color" content="#111522">
+  <title>A little owl with a lot to say · Sophitia</title>
+  <link rel="icon" href="sophitia.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 16px/1.5 system-ui, sans-serif;
+      background: #111522;
+      color: #f6f1ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: clamp(16px, 5vw, 48px);
+      place-items: center;
+      background: radial-gradient(ellipse at 50% 20%, #28203f, transparent 70%);
+    }
+
+    main {
+      width: min(100%, 31rem);
+      padding: clamp(20px, 6vw, 40px);
+      border: 1px solid #55496e;
+      border-radius: 28px;
+      background: linear-gradient(150deg, #211d34, #141d2a);
+      text-align: center;
+    }
+
+    h1 { margin: 0; font-size: clamp(1.7rem, 6vw, 2.45rem); line-height: 1.12; }
+    p { margin: 0; }
+    .instructions { margin: 12px 0 20px; color: #ded3ee; }
+
+    .message {
+      display: grid;
+      min-height: 6rem;
+      padding: 14px;
+      place-content: center;
+      border: 1px solid #52445f;
+      border-radius: 16px;
+      background: #131522;
+      font-size: 1.125rem;
+      font-weight: 600;
+    }
+
+    .progress { margin: 12px 0 8px; color: #a7e8dc; }
+
+    button {
+      display: inline-grid;
+      gap: 8px;
+      justify-items: center;
+      margin: 0 auto 15px;
+      padding: 8px 14px 11px;
+      border: 1px solid transparent;
+      border-radius: 22px;
+      background: transparent;
+      color: #f6f1ff;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    button:hover { border-color: #73608d; background: #332645; }
+    button img { display: block; width: clamp(100px, 28vw, 138px); height: auto; }
+    a { color: #a7e8dc; text-underline-offset: .2em; }
+    :focus-visible { outline: 3px solid #a7e8dc; outline-offset: 4px; }
+    [hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>A little owl with a lot to say</h1>
+    <p class="instructions">Tap Sophitia to uncover all 30 messages.</p>
+    <div role="status" aria-atomic="true">
+      <p class="message" id="message">Your first message is waiting.</p>
+      <p class="progress" id="progress">0 of 30 discovered</p>
+    </div>
+    <button id="owl" type="button" hidden>
+      <img src="sophitia.png" width="256" height="256" alt="">
+      <span id="action">Reveal a message</span>
+    </button>
+    <noscript><p>Turn on JavaScript to play. “Your prompts are in good wings.”</p></noscript>
+    <p><a href="https://github.com/code-esthetics/sophitia#readme">Back to the Sophitia README</a></p>
+  </main>
+  <script src="messages.js"></script>
+  <script>
+    const owl = document.querySelector('#owl');
+    const message = document.querySelector('#message');
+    const progress = document.querySelector('#progress');
+    const action = document.querySelector('#action');
+    let remaining = [];
+
+    function shuffleMessages(previous) {
+      const shuffled = [...owlMessages];
+      for (let index = shuffled.length - 1; index > 0; index--) {
+        const next = Math.floor(Math.random() * (index + 1));
+        [shuffled[index], shuffled[next]] = [shuffled[next], shuffled[index]];
+      }
+
+      const firstIndex = shuffled.length - 1;
+      if (shuffled[firstIndex] === previous) {
+        const swapIndex = Math.floor(Math.random() * firstIndex);
+        [shuffled[firstIndex], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[firstIndex]];
+      }
+      return shuffled;
+    }
+
+    owl.addEventListener('click', () => {
+      if (remaining.length === 0) {
+        remaining = shuffleMessages(message.textContent);
+      }
+
+      message.textContent = remaining.pop();
+      const total = owlMessages.length;
+      const found = total - remaining.length;
+      progress.textContent = found === total
+        ? `All ${total} messages discovered!`
+        : `${found} of ${total} discovered`;
+      action.textContent = found === total ? 'Play again' : 'Reveal another message';
+    });
+
+    owl.hidden = false;
+  </script>
+</body>
+</html>

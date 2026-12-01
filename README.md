@@ -3,35 +3,50 @@
   <h1>Sophitia</h1>
   <p><strong>Big ideas. Tiny owl.</strong></p>
   <p>Your personal knowledge, prompts and creative workspace — always within wingspan.</p>
-  <p>Windows desktop app in development · Local-first by design</p>
+  <p>Windows desktop app in development</p>
+  <p><a href="https://code-esthetics.github.io/sophitia/"><strong>Play the owl message game</strong></a></p>
+  <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
 </div>
 
 ## Where ideas come to roost
 
-Sophitia is a compact desktop companion for the prompts you reuse, the projects you work on and the files you want close at hand. A small owl opens your workspace when you need it and tucks it away when you return to your work.
+**A tiny companion for your biggest ideas.** Keep reusable prompts, project notes and favourite files within reach. Hover to open, capture a thought and get back to creating.
 
-The interface is currently an HTML prototype. The native Windows app and optional local AI are planned. An installer will be available once a Windows build has been tested and packaged for public release.
+<p align="center"><img src="assets/branding/workspace-values.svg" width="880" alt="Local-first: your workspace, on your device. Privacy-focused: designed to work without an account. AI-enhanced: optional on-device AI on the roadmap."></p>
 
-<table>
-  <tr>
-    <td align="center"><img src="assets/screenshots/prompts.png" width="250" alt="Prototype Prompts view showing channels and reusable prompt cards"><br><strong>Prompts</strong></td>
-    <td align="center"><img src="assets/screenshots/spaces.png" width="250" alt="Prototype Spaces view showing a project timeline and a note composer"><br><strong>Spaces</strong></td>
-  </tr>
-</table>
+The core workspace is designed to work offline. See the [privacy notes](PRIVACY.md) for what’s planned.
 
-The screenshots show the V31 prototype with sample content.
+## Your personal workspace
 
-## What we’re building
+<p align="center"><img src="assets/screenshots/workspace.png" width="880" alt="The Sophitia browser prototype showing prompt channels, a project timeline and linked files."></p>
 
-- **Prompts** to organise reusable instructions by topic, pin favourites and copy them quickly.
-- **Spaces** to keep project notes, prompts, notebooks and file links together.
-- **Files and search** to find local documents, images and media alongside your notes and prompts.
-- **A desktop owl** to keep those tools within reach, with eight planned appearance themes.
+- **Prompts** to reuse your best instructions in one click.
+- **Spaces** to keep project notes, prompts and resources together.
+- **Files** to keep local documents and creative references close.
+- **Home** to return to recent and favourite ideas in seconds.
 
-The Windows app is designed to work offline for core tasks, with explicit folder access and optional on-device AI. See the [privacy notes](PRIVACY.md) for what’s planned and what applies to this showcase today.
+The screenshots show the V31 browser prototype with example content. The native Windows app is in development.
 
-## Follow development
+## Eight moods, one familiar
 
-[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Support and feedback](SUPPORT.md)
+<p align="center"><img src="assets/screenshots/themes.png" width="760" alt="Eight Sophitia themes: Aether Classic, Aether Violet, Obsidian, Pearl, Azure Slate, Lagoon Teal, Rose Dusk and Ivory Grey."></p>
 
-Sophitia is proprietary software. See the [rights notice](LICENSE) for terms covering the materials in this repository.
+From deep graphite to soft ivory, make your little workspace feel like yours.
+
+## Roadmap: local intelligence
+
+<p align="center"><img src="assets/branding/local-intelligence.svg" width="880" alt="Planned on-device AI for proofreading prompts, suggesting tags and titles, and improving search. You review suggestions before applying them."></p>
+
+**A little owl. A lot of wisdom.** Optional on-device AI is planned for proofreading, prompt refinement, organisation and search. Release dates are still open.
+
+## A little owl with a lot to say
+
+**[Play the owl message game](https://code-esthetics.github.io/sophitia/)** and see what Sophitia has to say. Tap the owl to collect all 30 messages in a shuffled round.
+
+> Your prompts are in good wings.
+
+## Feedback
+
+[Open an issue](https://github.com/code-esthetics/sophitia/issues/new/choose) or share an idea in [Discussions](https://github.com/code-esthetics/sophitia/discussions).
+
+[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Rights notice](LICENSE)
