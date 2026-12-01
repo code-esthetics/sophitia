@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="58" viewBox="0 0 216 58">
+  <defs>
+    <linearGradient id="mint" x2="1" y2="1">
+      <stop stop-color="#b2f3e7"/>
+      <stop offset="1" stop-color="#75d9c8"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="215" height="57" rx="12" fill="url(#mint)" stroke="#459e90"/>
+  <path d="M56 18l3.3 6.7 7.4 1.1-5.3 5.2 1.2 7.4-6.6-3.5-6.6 3.5 1.2-7.4-5.3-5.2 7.4-1.1z" fill="#192b30"/>
+  <text x="78" y="36" fill="#192b30" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="750">Star Now</text>
+</svg>
