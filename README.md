@@ -1,6 +1,9 @@
 <div align="center">
   <h1><img src="assets/branding/header-banner.svg" width="880" alt="Sophitia. Now available. Big ideas. Tiny owl. Your personal knowledge, prompts and creative workspace, always within wingspan. Local-first · Privacy-first · Desktop-companion."></h1>
-  <p><a href="https://github.com/code-esthetics/sophitia"><img src="assets/branding/star-now.svg" width="216" height="58" alt="Star Now on GitHub"></a></p>
+  <p>
+    <a href="https://github.com/code-esthetics/sophitia#repo-title-component"><img src="assets/branding/star-on-github.svg" width="202" height="48" alt="Star on GitHub"></a><br>
+    <sub>Click Star in the repository header to save Sophitia.</sub>
+  </p>
   <p>
     <a href="#your-personal-workspace"><img src="assets/branding/nav-workspace.svg" width="109" height="34" alt="Workspace"></a>
     <a href="#eight-moods-one-familiar"><img src="assets/branding/nav-themes.svg" width="89" height="34" alt="Themes"></a>
@@ -57,6 +60,6 @@ A tiny philosopher with an opinion on everything. Tap the owl to discover 30 mes
 
 <div align="center">
   <h2><img src="assets/branding/give-your-ideas-wings.svg" width="880" alt="Give your ideas wings. Less clutter. More clarity. A little companion for whatever you’re creating next."></h2>
-  <p><strong><a href="https://github.com/code-esthetics/sophitia/releases">Browse Releases</a></strong> · <a href="https://github.com/code-esthetics/sophitia">☆ Star on GitHub</a></p>
+  <p><strong><a href="https://github.com/code-esthetics/sophitia/releases">Browse Releases</a></strong> · <a href="https://github.com/code-esthetics/sophitia#repo-title-component">☆ Star on GitHub</a></p>
   <p><sub>Your prompts are in good wings.</sub></p>
 </div>
