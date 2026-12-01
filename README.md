@@ -1,7 +1,11 @@
 <div align="center">
   <h1><img src="assets/branding/header-banner.svg" width="880" alt="Sophitia. Now available. Big ideas. Tiny owl. Your personal knowledge, prompts and creative workspace, always within wingspan. Local-first · Privacy-first · Desktop-companion."></h1>
   <p><a href="https://github.com/code-esthetics/sophitia"><img src="assets/branding/star-now.svg" width="216" height="58" alt="Star Now on GitHub"></a></p>
-  <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
+  <p>
+    <a href="#your-personal-workspace"><img src="assets/branding/nav-workspace.svg" width="109" height="34" alt="Workspace"></a>
+    <a href="#eight-moods-one-familiar"><img src="assets/branding/nav-themes.svg" width="89" height="34" alt="Themes"></a>
+    <a href="#roadmap-local-intelligence"><img src="assets/branding/nav-roadmap.svg" width="99" height="34" alt="Roadmap"></a>
+  </p>
 </div>
 
 ## Where Ideas Come to Roost.
