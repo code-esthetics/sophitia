@@ -5,7 +5,6 @@
   <p>Your personal knowledge, prompts and creative workspace — always within wingspan.</p>
   <p><img src="assets/branding/header-values.svg" width="880" alt="Local-first · Privacy-first · Desktop-companion"></p>
   <p>Windows desktop app in development</p>
-  <p><a href="https://code-esthetics.github.io/sophitia/"><strong>Play the owl message game</strong></a></p>
   <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
 </div>
 
@@ -42,9 +41,160 @@ From deep graphite to soft ivory, make your little workspace feel like yours.
 
 ## A little owl with a lot to say
 
-**[Play the owl message game](https://code-esthetics.github.io/sophitia/)** and see what Sophitia has to say. Tap the owl to collect all 30 messages in a shuffled round.
+<details>
+<summary>🦉 <strong>Ask Sophitia</strong></summary>
 
-> Your prompts are in good wings.
+<details>
+<summary>Message 1</summary>
+<blockquote>Your prompts are in good wings.</blockquote>
+</details>
+
+<details>
+<summary>Message 2</summary>
+<blockquote>Big ideas. Tiny owl.</blockquote>
+</details>
+
+<details>
+<summary>Message 3</summary>
+<blockquote>Organized chaos, perfected.</blockquote>
+</details>
+
+<details>
+<summary>Message 4</summary>
+<blockquote>Collecting thoughts like loot.</blockquote>
+</details>
+
+<details>
+<summary>Message 5</summary>
+<blockquote>Sophitia is watching. Respectfully.</blockquote>
+</details>
+
+<details>
+<summary>Message 6</summary>
+<blockquote>Quietly plotting your productivity.</blockquote>
+</details>
+
+<details>
+<summary>Message 7</summary>
+<blockquote>A little less searching, a little more creating.</blockquote>
+</details>
+
+<details>
+<summary>Message 8</summary>
+<blockquote>Your favourite files are just a hover away.</blockquote>
+</details>
+
+<details>
+<summary>Message 9</summary>
+<blockquote>Why rewrite when you can reuse?</blockquote>
+</details>
+
+<details>
+<summary>Message 10</summary>
+<blockquote>Lost a prompt? Not on my watch.</blockquote>
+</details>
+
+<details>
+<summary>Message 11</summary>
+<blockquote>Offline is a feature, not a bug.</blockquote>
+</details>
+
+<details>
+<summary>Message 12</summary>
+<blockquote>One less browser tab to worry about.</blockquote>
+</details>
+
+<details>
+<summary>Message 13</summary>
+<blockquote>Even owls have favourite channels.</blockquote>
+</details>
+
+<details>
+<summary>Message 14</summary>
+<blockquote>Recently used. Never forgotten.</blockquote>
+</details>
+
+<details>
+<summary>Message 15</summary>
+<blockquote>Your files have found their nest.</blockquote>
+</details>
+
+<details>
+<summary>Message 16</summary>
+<blockquote>Great ideas shouldn&#39;t get buried.</blockquote>
+</details>
+
+<details>
+<summary>Message 17</summary>
+<blockquote>Hover. Discover. Create. Repeat.</blockquote>
+</details>
+
+<details>
+<summary>Message 18</summary>
+<blockquote>A tiny companion for massive projects.</blockquote>
+</details>
+
+<details>
+<summary>Message 19</summary>
+<blockquote>Everything in its rightful nest.</blockquote>
+</details>
+
+<details>
+<summary>Message 20</summary>
+<blockquote>Stored on this device</blockquote>
+</details>
+
+<details>
+<summary>Message 21</summary>
+<blockquote>Your knowledge, within wingspan.</blockquote>
+</details>
+
+<details>
+<summary>Message 22</summary>
+<blockquote>A little space for big ideas.</blockquote>
+</details>
+
+<details>
+<summary>Message 23</summary>
+<blockquote>Always one hover away.</blockquote>
+</details>
+
+<details>
+<summary>Message 24</summary>
+<blockquote>Keep your thoughts close.</blockquote>
+</details>
+
+<details>
+<summary>Message 25</summary>
+<blockquote>Make room for inspiration.</blockquote>
+</details>
+
+<details>
+<summary>Message 26</summary>
+<blockquote>Where ideas come to roost.</blockquote>
+</details>
+
+<details>
+<summary>Message 27</summary>
+<blockquote>A little owl. A lot of wisdom.</blockquote>
+</details>
+
+<details>
+<summary>Message 28</summary>
+<blockquote>Give your ideas wings.</blockquote>
+</details>
+
+<details>
+<summary>Message 29</summary>
+<blockquote>Think big. Nest small.</blockquote>
+</details>
+
+<details>
+<summary>Message 30</summary>
+<blockquote>A nest for your next big thing.</blockquote>
+</details>
+
+</details>
 
 ## Feedback
 
