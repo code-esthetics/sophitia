@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><img src="assets/branding/header-banner.svg" width="880" alt="Sophitia. Big ideas. Tiny owl. Your personal knowledge, prompts and creative workspace, always within wingspan. Windows app in development. Local-first · Privacy-first · Desktop-companion."></h1>
+  <h1><img src="assets/branding/header-banner.svg" width="880" alt="Sophitia. Now available. Big ideas. Tiny owl. Your personal knowledge, prompts and creative workspace, always within wingspan. Local-first · Privacy-first · Desktop-companion."></h1>
   <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
 </div>
 
@@ -20,7 +20,7 @@ The core workspace is designed to work offline. See the [privacy notes](PRIVACY.
 - **Files** to keep local documents and creative references close.
 - **Home** to return to recent and favourite ideas in seconds.
 
-The screenshots show the V31 browser prototype with example content. The native Windows app is in development.
+The screenshots show the V31 browser prototype with example content.
 
 ## Eight moods, one familiar
 
