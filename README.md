@@ -3,38 +3,38 @@
   <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
 </div>
 
-## Where ideas come to roost
+## Where Ideas Come to Roost
 
 **A tiny companion for your biggest ideas.** Keep reusable prompts, project notes and favourite files within reach. Hover to open, capture a thought and get back to creating.
 
 <p align="center"><img src="assets/branding/workspace-values.svg" width="880" alt="Local-first: your workspace, on your device. Privacy-focused: designed to work without an account. AI-enhanced: optional on-device AI on the roadmap."></p>
 
-The core workspace is designed to work offline. See the [privacy notes](PRIVACY.md) for what’s planned.
+## Your Personal Workspace
 
-## Your personal workspace
-
-<p align="center"><img src="assets/screenshots/workspace-rounded.svg" width="880" alt="The Sophitia browser prototype showing prompt channels, a project timeline and linked files."></p>
+<p align="center">
+  <img src="assets/screenshots/workspace-rounded.svg" width="880" alt="The Sophitia browser prototype showing prompt channels, a project timeline and linked files."><br>
+  <sub>Prompt channels, project timelines and linked files.</sub>
+</p>
 
 - **Prompts** to reuse your best instructions in one click.
 - **Spaces** to keep project notes, prompts and resources together.
 - **Files** to keep local documents and creative references close.
 - **Home** to return to recent and favourite ideas in seconds.
 
-The screenshots show the V31 browser prototype with example content.
+## Eight Moods, One Familiar
 
-## Eight moods, one familiar
+<p align="center">
+  <img src="assets/screenshots/themes-rounded.svg" width="760" alt="Eight Sophitia themes: Aether Classic, Aether Violet, Obsidian, Pearl, Azure Slate, Lagoon Teal, Rose Dusk and Ivory Grey."><br>
+  <sub>From deep graphite to soft ivory, make your little workspace feel like yours.</sub>
+</p>
 
-<p align="center"><img src="assets/screenshots/themes-rounded.svg" width="760" alt="Eight Sophitia themes: Aether Classic, Aether Violet, Obsidian, Pearl, Azure Slate, Lagoon Teal, Rose Dusk and Ivory Grey."></p>
-
-From deep graphite to soft ivory, make your little workspace feel like yours.
-
-## Roadmap: local intelligence
+## Roadmap: Local Intelligence
 
 <p align="center"><img src="assets/branding/local-intelligence.svg" width="880" alt="Planned on-device AI for proofreading prompts, suggesting tags and titles, and improving search. You review suggestions before applying them."></p>
 
 **A little owl. A lot of wisdom.** Optional on-device AI is planned for proofreading, prompt refinement, organisation and search. Release dates are still open.
 
-## A little owl with a lot to say
+## A Little Owl With a Lot to Say
 
 <details>
 <summary>🦉 <strong>Ask Sophitia</strong></summary>
