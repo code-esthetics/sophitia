@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130">
+  <defs>
+    <radialGradient id="background" cx=".5" cy="0" r=".78">
+      <stop stop-color="#35264e"/>
+      <stop offset="1" stop-color="#181a2b"/>
+    </radialGradient>
+  </defs>
+  <rect width="880" height="130" rx="12" fill="url(#background)"/>
+  <g font-family="Segoe UI, system-ui, sans-serif" text-anchor="middle">
+    <text x="440" y="58" fill="#e4cef8" font-size="30" font-weight="650">Give your ideas wings.</text>
+    <text x="440" y="92" fill="#d0d5e5" font-size="17">Less clutter. More clarity. A little companion for whatever you’re creating next.</text>
+  </g>
+</svg>

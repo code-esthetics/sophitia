@@ -3,11 +3,15 @@
   <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
 </div>
 
-## Where Ideas Come to Roost
+## Where Ideas Come to Roost.
 
-**A tiny companion for your biggest ideas.** Keep reusable prompts, project notes and favourite files within reach. Hover to open, capture a thought and get back to creating.
+**Less searching. More creating.**
 
-<p align="center"><img src="assets/branding/workspace-values.svg" width="880" alt="Local-first: your workspace, on your device. Privacy-focused: designed to work without an account. AI-enhanced: optional on-device AI on the roadmap."></p>
+Meet Sophitia, your personal desktop companion for prompts, knowledge and creative projects. Keep everything that matters within wingspan, without interrupting your flow.
+
+*Hover. Discover. Create. Repeat.*
+
+<p align="center"><img src="assets/branding/workspace-values.svg" width="880" alt="Local-first. Your knowledge. Your device. Your rules. Keep your creative world close, wherever inspiration strikes. Privacy-first. Personal by design. A workspace built around you, not your data. AI-enhanced. Small owl. Smarter workflow. On-device intelligence is coming to make everyday productivity feel effortless."></p>
 
 ## Your Personal Workspace
 
@@ -23,39 +27,31 @@
 
 ## Eight Moods, One Familiar
 
+**Your desk. Your aesthetic. Your little owl.**
+
 <p align="center">
   <img src="assets/screenshots/themes-rounded.svg" width="760" alt="Eight Sophitia themes: Aether Classic, Aether Violet, Obsidian, Pearl, Azure Slate, Lagoon Teal, Rose Dusk and Ivory Grey."><br>
-  <sub>From deep graphite to soft ivory, make your little workspace feel like yours.</sub>
+  <sub>Eight carefully crafted themes. One familiar experience. Make Sophitia unmistakably yours.</sub>
 </p>
 
 ## Roadmap: Local Intelligence
 
-<p align="center"><img src="assets/branding/local-intelligence.svg" width="880" alt="Planned on-device AI for proofreading prompts, suggesting tags and titles, and improving search. You review suggestions before applying them."></p>
+<p align="center"><img src="assets/branding/local-intelligence.svg" width="880" alt="A little owl. A lot of wisdom. Optional on-device AI is planned to help you refine prompts, organise your workspace and discover relevant knowledge. More intelligence. Less effort. Entirely yours."></p>
 
-**A little owl. A lot of wisdom.** Optional on-device AI is planned for proofreading, prompt refinement, organisation and search. Release dates are still open.
+## What Does the Owl Say?
 
-## A Little Owl With a Lot to Say
+A tiny philosopher with an opinion on everything. Tap the owl to discover 30 messages in a shuffled round.
 
-<details>
-<summary>🦉 <strong>Ask Sophitia</strong></summary>
-
-| Prompts & Files | At Your Desk | Owl Wisdom |
-| --- | --- | --- |
-| <sub>Your prompts are in good wings.</sub> | <sub>Organized chaos, perfected.</sub> | <sub>Big ideas. Tiny owl.</sub> |
-| <sub>Your favourite files are just a hover away.</sub> | <sub>A little less searching, a little more creating.</sub> | <sub>Collecting thoughts like loot.</sub> |
-| <sub>Why rewrite when you can reuse?</sub> | <sub>Offline is a feature, not a bug.</sub> | <sub>Sophitia is watching. Respectfully.</sub> |
-| <sub>Lost a prompt? Not on my watch.</sub> | <sub>Hover. Discover. Create. Repeat.</sub> | <sub>Quietly plotting your productivity.</sub> |
-| <sub>One less browser tab to worry about.</sub> | <sub>A tiny companion for massive projects.</sub> | <sub>Make room for inspiration.</sub> |
-| <sub>Even owls have favourite channels.</sub> | <sub>Stored on this device</sub> | <sub>Where ideas come to roost.</sub> |
-| <sub>Recently used. Never forgotten.</sub> | <sub>Your knowledge, within wingspan.</sub> | <sub>A little owl. A lot of wisdom.</sub> |
-| <sub>Your files have found their nest.</sub> | <sub>A little space for big ideas.</sub> | <sub>Give your ideas wings.</sub> |
-| <sub>Great ideas shouldn&#39;t get buried.</sub> | <sub>Always one hover away.</sub> | <sub>Think big. Nest small.</sub> |
-| <sub>Everything in its rightful nest.</sub> | <sub>Keep your thoughts close.</sub> | <sub>A nest for your next big thing.</sub> |
-
-</details>
+**[🦉 Ask Sophitia](https://code-esthetics.github.io/sophitia/)**
 
 ## Feedback
 
 [Open an issue](https://github.com/code-esthetics/sophitia/issues/new/choose) or share an idea in [Discussions](https://github.com/code-esthetics/sophitia/discussions).
 
 [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Rights notice](LICENSE)
+
+<div align="center">
+  <h2><img src="assets/branding/give-your-ideas-wings.svg" width="880" alt="Give your ideas wings. Less clutter. More clarity. A little companion for whatever you’re creating next."></h2>
+  <p><strong><a href="https://github.com/code-esthetics/sophitia/releases">Browse Releases</a></strong> · <a href="https://github.com/code-esthetics/sophitia">☆ Star on GitHub</a></p>
+  <p><sub>Your prompts are in good wings.</sub></p>
+</div>

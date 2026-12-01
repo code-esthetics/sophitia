@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Play with the Sophitia owl and collect all 30 messages.">
-  <meta name="theme-color" content="#111522">
-  <title>A little owl with a lot to say · Sophitia</title>
-  <link rel="icon" href="sophitia.png">
+  <meta name="theme-color" content="#11131f">
+  <title>What does the owl say? · Sophitia</title>
+  <link rel="icon" href="owl.png">
   <style>
     :root {
       color-scheme: dark;
       font: 16px/1.5 system-ui, sans-serif;
-      background: #111522;
+      background: #11131f;
       color: #f6f1ff;
     }
 
@@ -24,53 +24,91 @@
       margin: 0;
       padding: clamp(16px, 5vw, 48px);
       place-items: center;
-      background: radial-gradient(ellipse at 50% 20%, #28203f, transparent 70%);
+      background: radial-gradient(ellipse at 50% 18%, #241c35, transparent 65%);
     }
 
     main {
-      width: min(100%, 31rem);
-      padding: clamp(20px, 6vw, 40px);
-      border: 1px solid #55496e;
-      border-radius: 28px;
-      background: linear-gradient(150deg, #211d34, #141d2a);
+      width: min(100%, 30rem);
+      padding: clamp(16px, 5vw, 24px);
+      border: 1px solid #373149;
+      border-radius: 20px;
+      background: #1a1b2c;
       text-align: center;
     }
 
-    h1 { margin: 0; font-size: clamp(1.7rem, 6vw, 2.45rem); line-height: 1.12; }
+    h1 {
+      margin: 0;
+      color: #e4cef8;
+      font-size: clamp(1.35rem, 5vw, 1.7rem);
+      line-height: 1.2;
+    }
+
     p { margin: 0; }
-    .instructions { margin: 12px 0 20px; color: #ded3ee; }
+    .instructions { margin: 10px 0 12px; color: #d3d4e4; font-size: .92rem; }
 
     .message {
       display: grid;
-      min-height: 6rem;
+      min-height: 4.7rem;
       padding: 14px;
       place-content: center;
-      border: 1px solid #52445f;
-      border-radius: 16px;
-      background: #131522;
-      font-size: 1.125rem;
-      font-weight: 600;
+      border: 1px solid #756492;
+      border-radius: 12px;
+      background: #29253d;
     }
 
-    .progress { margin: 12px 0 8px; color: #a7e8dc; }
-
     button {
-      display: inline-grid;
-      gap: 8px;
-      justify-items: center;
-      margin: 0 auto 15px;
-      padding: 8px 14px 11px;
-      border: 1px solid transparent;
-      border-radius: 22px;
-      background: transparent;
-      color: #f6f1ff;
+      min-height: 44px;
+      border: 1px solid #756492;
+      border-radius: 999px;
+      background: #3a304a;
+      color: #f6ebff;
       font: inherit;
-      font-weight: 650;
       cursor: pointer;
     }
 
-    button:hover { border-color: #73608d; background: #332645; }
-    button img { display: block; width: clamp(100px, 28vw, 138px); height: auto; }
+    button:hover { background: #514266; }
+    .owl {
+      display: inline-grid;
+      gap: 3px;
+      justify-items: center;
+      margin: 0 auto 12px;
+      padding: 4px 12px;
+      border-color: transparent;
+      border-radius: 12px;
+      background: transparent;
+      color: #a7e8dc;
+      font-size: .86rem;
+    }
+
+    .owl img { display: block; width: 82px; height: auto; mix-blend-mode: lighten; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin: 12px 0 8px;
+      color: #d3d4e4;
+      font-size: .87rem;
+    }
+
+    .ask { padding: 6px 14px; }
+    progress {
+      display: block;
+      width: 100%;
+      height: 6px;
+      border: 0;
+      border-radius: 999px;
+      overflow: hidden;
+      appearance: none;
+      background: #3b394d;
+      accent-color: #81dacb;
+    }
+
+    progress::-webkit-progress-bar { background: #3b394d; }
+    progress::-webkit-progress-value { background: #81dacb; border-radius: 999px; }
+    progress::-moz-progress-bar { background: #81dacb; border-radius: 999px; }
+    .return { margin-top: 16px; font-size: .83rem; }
     a { color: #a7e8dc; text-underline-offset: .2em; }
     :focus-visible { outline: 3px solid #a7e8dc; outline-offset: 4px; }
     [hidden] { display: none; }
@@ -78,25 +116,29 @@
 </head>
 <body>
   <main>
-    <h1>A little owl with a lot to say</h1>
-    <p class="instructions">Tap Sophitia to uncover all 30 messages.</p>
-    <div role="status" aria-atomic="true">
-      <p class="message" id="message">Your first message is waiting.</p>
-      <p class="progress" id="progress">0 of 30 discovered</p>
-    </div>
-    <button id="owl" type="button" hidden>
-      <img src="sophitia.png" width="256" height="256" alt="">
-      <span id="action">Reveal a message</span>
+    <h1>What does the owl say?</h1>
+    <p class="instructions">A tiny philosopher with an opinion on everything.</p>
+    <button class="owl" id="owl" type="button" aria-label="Ask Sophitia, the owl" hidden>
+      <img src="owl.png" width="91" height="91" alt="">
+      <span>Tap the owl</span>
     </button>
+    <p class="message" id="message" role="status">Your first message is waiting.</p>
+    <div class="controls">
+      <p id="count">0 / 30 discovered</p>
+      <button class="ask" id="ask" type="button" hidden>Ask Sophitia</button>
+    </div>
+    <progress id="progress" value="0" max="30" aria-label="Messages discovered"></progress>
     <noscript><p>Turn on JavaScript to play. “Your prompts are in good wings.”</p></noscript>
-    <p><a href="https://github.com/code-esthetics/sophitia#readme">Back to the Sophitia README</a></p>
+    <p class="return"><a href="https://github.com/code-esthetics/sophitia#what-does-the-owl-say">Back to the Sophitia README</a></p>
   </main>
   <script src="messages.js"></script>
   <script>
     const owl = document.querySelector('#owl');
+    const ask = document.querySelector('#ask');
     const message = document.querySelector('#message');
+    const count = document.querySelector('#count');
     const progress = document.querySelector('#progress');
-    const action = document.querySelector('#action');
+    const total = owlMessages.length;
     let remaining = [];
 
     function shuffleMessages(previous) {
@@ -114,21 +156,24 @@
       return shuffled;
     }
 
-    owl.addEventListener('click', () => {
+    function revealMessage() {
       if (remaining.length === 0) {
         remaining = shuffleMessages(message.textContent);
       }
 
       message.textContent = remaining.pop();
-      const total = owlMessages.length;
       const found = total - remaining.length;
-      progress.textContent = found === total
-        ? `All ${total} messages discovered!`
-        : `${found} of ${total} discovered`;
-      action.textContent = found === total ? 'Play again' : 'Reveal another message';
-    });
+      progress.value = found;
+      count.textContent = found === total
+        ? `All ${total} discovered!`
+        : `${found} / ${total} discovered`;
+      ask.textContent = found === total ? 'Play again' : 'Ask Sophitia';
+    }
 
-    owl.hidden = false;
+    for (const control of [owl, ask]) {
+      control.addEventListener('click', revealMessage);
+      control.hidden = false;
+    }
   </script>
 </body>
 </html>
