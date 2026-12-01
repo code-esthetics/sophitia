@@ -1,10 +1,5 @@
 <div align="center">
-  <img src="assets/branding/sophitia-owl.png" width="144" height="144" alt="Sophitia, a purple owl with teal eyes">
-  <h1>Sophitia</h1>
-  <p><strong>Big ideas. Tiny owl.</strong></p>
-  <p>Your personal knowledge, prompts and creative workspace — always within wingspan.</p>
-  <p><img src="assets/branding/header-values.svg" width="880" alt="Local-first · Privacy-first · Desktop-companion"></p>
-  <p>Windows desktop app in development</p>
+  <h1><img src="assets/branding/header-banner.svg" width="880" alt="Sophitia. Big ideas. Tiny owl. Your personal knowledge, prompts and creative workspace, always within wingspan. Windows app in development. Local-first · Privacy-first · Desktop-companion."></h1>
   <p><a href="#your-personal-workspace">Explore</a> · <a href="#eight-moods-one-familiar">Themes</a> · <a href="#roadmap-local-intelligence">Roadmap</a></p>
 </div>
 
