@@ -39,36 +39,18 @@
 <details>
 <summary>🦉 <strong>Ask Sophitia</strong></summary>
 
-- Your prompts are in good wings.
-- Big ideas. Tiny owl.
-- Organized chaos, perfected.
-- Collecting thoughts like loot.
-- Sophitia is watching. Respectfully.
-- Quietly plotting your productivity.
-- A little less searching, a little more creating.
-- Your favourite files are just a hover away.
-- Why rewrite when you can reuse?
-- Lost a prompt? Not on my watch.
-- Offline is a feature, not a bug.
-- One less browser tab to worry about.
-- Even owls have favourite channels.
-- Recently used. Never forgotten.
-- Your files have found their nest.
-- Great ideas shouldn't get buried.
-- Hover. Discover. Create. Repeat.
-- A tiny companion for massive projects.
-- Everything in its rightful nest.
-- Stored on this device
-- Your knowledge, within wingspan.
-- A little space for big ideas.
-- Always one hover away.
-- Keep your thoughts close.
-- Make room for inspiration.
-- Where ideas come to roost.
-- A little owl. A lot of wisdom.
-- Give your ideas wings.
-- Think big. Nest small.
-- A nest for your next big thing.
+| Prompts & Files | At Your Desk | Owl Wisdom |
+| --- | --- | --- |
+| <sub>Your prompts are in good wings.</sub> | <sub>Organized chaos, perfected.</sub> | <sub>Big ideas. Tiny owl.</sub> |
+| <sub>Your favourite files are just a hover away.</sub> | <sub>A little less searching, a little more creating.</sub> | <sub>Collecting thoughts like loot.</sub> |
+| <sub>Why rewrite when you can reuse?</sub> | <sub>Offline is a feature, not a bug.</sub> | <sub>Sophitia is watching. Respectfully.</sub> |
+| <sub>Lost a prompt? Not on my watch.</sub> | <sub>Hover. Discover. Create. Repeat.</sub> | <sub>Quietly plotting your productivity.</sub> |
+| <sub>One less browser tab to worry about.</sub> | <sub>A tiny companion for massive projects.</sub> | <sub>Make room for inspiration.</sub> |
+| <sub>Even owls have favourite channels.</sub> | <sub>Stored on this device</sub> | <sub>Where ideas come to roost.</sub> |
+| <sub>Recently used. Never forgotten.</sub> | <sub>Your knowledge, within wingspan.</sub> | <sub>A little owl. A lot of wisdom.</sub> |
+| <sub>Your files have found their nest.</sub> | <sub>A little space for big ideas.</sub> | <sub>Give your ideas wings.</sub> |
+| <sub>Great ideas shouldn&#39;t get buried.</sub> | <sub>Always one hover away.</sub> | <sub>Think big. Nest small.</sub> |
+| <sub>Everything in its rightful nest.</sub> | <sub>Keep your thoughts close.</sub> | <sub>A nest for your next big thing.</sub> |
 
 </details>
 
