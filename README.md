@@ -11,7 +11,7 @@ Meet Sophitia, your personal desktop companion for prompts, knowledge and creati
 
 *Hover. Discover. Create. Repeat.*
 
-<p align="center"><img src="assets/branding/workspace-values.png" width="880" alt="Local-first. Your knowledge. Your device. Keep your creative world close, wherever inspiration strikes. Privacy-first. Personal by design. A workspace built around you, not your data. AI-enhanced. Small owl. Smarter workflow. On-device intelligence is coming to make everyday productivity feel effortless."></p>
+<p align="center"><img src="assets/branding/workspace-values-cropped.svg" width="880" alt="Local-first. Your knowledge. Your device. Keep your creative world close, wherever inspiration strikes. Privacy-first. Personal by design. A workspace built around you, not your data. AI-enhanced. Small owl. Smarter workflow. On-device intelligence is coming to make everyday productivity feel effortless."></p>
 
 ## Your Personal Workspace
 
