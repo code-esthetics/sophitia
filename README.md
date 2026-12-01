@@ -51,7 +51,7 @@ Meet Sophitia, your personal desktop companion for prompts, knowledge and creati
 
 A tiny philosopher with an opinion on everything. Tap the owl to discover 30 messages in a shuffled round.
 
-**[🦉 Ask Sophitia](https://code-esthetics.github.io/sophitia/)**
+**[🦉 Ask Sophitia](https://get-sophitia.github.io/#ask-sophitia)**
 
 ## Feedback
 
