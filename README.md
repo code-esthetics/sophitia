@@ -57,7 +57,7 @@ A tiny philosopher with an opinion on everything. Tap the owl to discover 30 mes
 
 [Open an issue](https://github.com/code-esthetics/sophitia/issues/new/choose) or share an idea in [Discussions](https://github.com/code-esthetics/sophitia/discussions).
 
-[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Rights notice](LICENSE)
+[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Press Kit](press/) · [Rights notice](LICENSE)
 
 <div align="center">
   <h2><img src="assets/branding/give-your-ideas-wings.svg" width="880" alt="Give your ideas wings. Less clutter. More clarity. A little companion for whatever you’re creating next."></h2>
