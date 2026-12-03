@@ -3,7 +3,7 @@
   <p>
     <a href="https://github.com/code-esthetics/sophitia/releases"><img src="assets/branding/download-for-windows.svg" width="248" height="48" alt="Download for Windows"></a> 
     <a href="https://github.com/code-esthetics/sophitia#repo-title-component"><img src="assets/branding/star-on-github.svg" width="202" height="48" alt="Star on GitHub"></a><br>
-    <sub>The Windows installer will appear in Releases. Click Star in the repository header to save Sophitia.</sub>
+    <sub>Sophitia is now in beta. Less searching. More creating.</sub>
   </p>
   <p>
     <a href="#your-personal-workspace"><img src="assets/branding/nav-workspace.svg" width="109" height="34" alt="Workspace"></a>
